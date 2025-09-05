@@ -31,7 +31,7 @@ color: #c00;
 </head>
 <body>
 <div class="message">
-You fell for the phish simulation by <span class="highlight">Your Name</span> as a part of the APCSP curriculum.
+You fell for the phish simulation by <span class="highlight">Brian Jeong</span> as a part of the APCSP curriculum.
 <br><br>
 Please contact <span class="highlight">Mr. Rohit</span> for more information.
 <br><br>
